@@ -1,0 +1,17 @@
+{
+  "compressed_token_num": 1024,
+  "slices_per_group": 3,
+  "image_size": 224,
+  "compressor_layers": 1,
+  "compressor_heads": 8,
+  "nii_placeholder_token": "<nii_placeholder>",
+  "norm_percentile": [
+    0.5,
+    99.5
+  ],
+  "fusion_layers": [
+    6,
+    12,
+    18
+  ]
+}
